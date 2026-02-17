@@ -44,7 +44,6 @@ function generatePattern(
 ): Coin[] {
   const coins: Coin[] = [];
   const playHeight = PLAY_BOTTOM - PLAY_TOP;
-  const centerY = (PLAY_TOP + PLAY_BOTTOM) / 2;
 
   switch (pattern) {
     case 'line': {

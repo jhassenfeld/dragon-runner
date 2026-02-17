@@ -4,14 +4,12 @@ import { CANVAS_WIDTH, CANVAS_HEIGHT } from '../config/constants';
 
 interface InterludeScreenProps {
   gameLoop: GameLoop | null;
-  level: number;
   totalCoins: number;
   onNextLevel: () => void;
 }
 
 export const InterludeScreen: React.FC<InterludeScreenProps> = ({
   gameLoop,
-  level,
   totalCoins,
   onNextLevel,
 }) => {

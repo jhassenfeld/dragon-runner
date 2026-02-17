@@ -115,7 +115,6 @@ function App() {
         {phase === 'interlude' && (
           <InterludeScreen
             gameLoop={gameLoopRef.current}
-            level={currentLevel}
             totalCoins={gameLoopRef.current?.getTotalCoins() ?? 0}
             onNextLevel={handleNextLevel}
           />

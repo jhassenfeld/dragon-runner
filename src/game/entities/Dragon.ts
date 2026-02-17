@@ -36,7 +36,6 @@ export class Dragon {
 
   // Success animation
   private successProgress = 0;
-  private successStartY = 0;
 
   constructor() {
     this.x = CANVAS_WIDTH * DRAGON_X_PERCENT;
@@ -78,7 +77,6 @@ export class Dragon {
   startSuccessAnimation(type: 'goOver' | 'goUnder' | 'goThrough') {
     this.animation = type;
     this.successProgress = 0;
-    this.successStartY = this.y;
   }
 
   startKnockedOut() {
